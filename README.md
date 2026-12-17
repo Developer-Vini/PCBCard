@@ -1,4 +1,10 @@
-"# PCBCard" 
+# PCBCard
+This is an NFC card where you can scan and read a random biblical passage about the birth of Christ the King.
+
+# VIEW
+<img src="https://raw.githubusercontent.com/Developer-Vini/PCBCard/refs/heads/main/docs/images/Screenshot_1.png">
+<img src="https://github.com/Developer-Vini/PCBCard/blob/main/docs/images/Screenshot_2.png?raw=true%20">
+<img src="https://github.com/Developer-Vini/PCBCard/blob/main/docs/images/Screenshot_3.png?raw=true">
 
 
 # BOM 
